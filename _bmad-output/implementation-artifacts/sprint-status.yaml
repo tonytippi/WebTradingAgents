@@ -1,0 +1,67 @@
+# generated: 2026-04-27
+# last_updated: 2026-04-28
+# project: WebTradingAgents
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective completed
+
+generated: 2026-04-27
+last_updated: 2026-04-28
+project: WebTradingAgents
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: done
+  1-1-define-persistence-schema: done
+  1-2-build-historical-report-scanner: done
+  1-3-parse-and-normalize-final-decisions: done
+  1-4-persist-report-sections: done
+  epic-1-retrospective: optional
+  epic-2: done
+  2-1-build-reports-list-api: done
+  2-2-build-reports-list-ui: done
+  2-3-build-report-detail-api: done
+  2-4-build-report-detail-workspace-ui: done
+  epic-2-retrospective: optional
+  epic-3: done
+  3-1-integrate-market-price-data-service: done
+  3-2-build-chart-data-endpoint: done
+  3-3-render-signal-overlay-on-report-detail: done
+  epic-3-retrospective: optional
+  epic-4: done
+  4-1-create-run-request-api: done
+  4-2-build-background-job-worker: done
+  4-3-auto-ingest-completed-runs: done
+  4-4-build-run-center-ui: done
+  epic-4-retrospective: optional
+  epic-5: done
+  5-1-implement-outcome-calculation-engine: done
+  5-2-build-accuracy-summary-api: done
+  5-3-build-accuracy-lab-ui: done
+  5-4-build-compare-view: done
+  epic-5-retrospective: optional
+  epic-6: done
+  6-1-separate-stable-and-heuristic-parsers: done
+  6-2-add-import-diagnostics: done
+  6-3-add-configuration-for-accuracy-rules: done
+  epic-6-retrospective: optional
